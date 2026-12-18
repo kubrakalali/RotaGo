@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="rootPane" prefHeight="720.0" prefWidth="1280.0" 
+           style="-fx-background-color: linear-gradient(to bottom right, #ff9a9e, #fecfef);" 
+           xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" 
+           fx:controller="acenta.ui.ProfileController">
+
+    <VBox alignment="TOP_CENTER" maxWidth="600.0" maxHeight="700.0" spacing="20.0" 
+          style="-fx-background-color: white; -fx-background-radius: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 15, 0, 0, 5); -fx-padding: 40;">
+        
+        <VBox alignment="CENTER" spacing="5">
+            <Label text="Profilim" textFill="#d63031">
+                <font>
+                    <Font name="Times New Roman Bold" size="32.0" />
+                </font>
+            </Label>
+            <Label text="Kişisel bilgilerinizi aşağıdan güncelleyebilirsiniz." textFill="#777">
+                <font><Font size="14.0" /></font>
+            </Label>
+        </VBox>
+
+        <Separator style="-fx-opacity: 0.5;">
+            <VBox.margin><Insets top="5.0" bottom="5.0"/></VBox.margin>
+        </Separator>
+
+        <VBox spacing="15.0">
+            
+            <HBox spacing="15.0">
+                <VBox HBox.hgrow="ALWAYS" spacing="5">
+                    <Label text="Ad" textFill="#555" style="-fx-font-weight: bold;"/>
+                    <TextField fx:id="txtAd" promptText="Adınız" prefHeight="45.0" 
+                               style="-fx-background-radius: 10; -fx-border-color: #fab1a0; -fx-border-radius: 10; -fx-background-color: #fff0f0;">
+                        <font><Font size="14.0"/></font>
+                    </TextField>
+                </VBox>
+                <VBox HBox.hgrow="ALWAYS" spacing="5">
+                    <Label text="Soyad" textFill="#555" style="-fx-font-weight: bold;"/>
+                    <TextField fx:id="txtSoyad" promptText="Soyadınız" prefHeight="45.0" 
+                               style="-fx-background-radius: 10; -fx-border-color: #fab1a0; -fx-border-radius: 10; -fx-background-color: #fff0f0;">
+                        <font><Font size="14.0"/></font>
+                    </TextField>
+                </VBox>
+            </HBox>
+            
+            <VBox spacing="5">
+                <Label text="E-posta (Değiştirilemez)" textFill="#999" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtEposta" promptText="E-posta" prefHeight="45.0" disable="true" 
+                           style="-fx-background-radius: 10; -fx-border-color: #ccc; -fx-border-radius: 10; -fx-opacity: 0.8;">
+                    <font><Font size="14.0"/></font>
+                </TextField>
+            </VBox>
+            
+            <VBox spacing="5">
+                <Label text="Telefon Numarası" textFill="#555" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtTelefon" promptText="555xxxxxxx" prefHeight="45.0" 
+                           style="-fx-background-radius: 10; -fx-border-color: #fab1a0; -fx-border-radius: 10; -fx-background-color: white;">
+                    <font><Font size="14.0"/></font>
+                </TextField>
+            </VBox>
+            
+            <VBox spacing="5">
+                <Label text="Yeni Şifre" textFill="#555" style="-fx-font-weight: bold;"/>
+                <PasswordField fx:id="pwSifreYeni" promptText="Değiştirmek istemiyorsanız boş bırakın" 
+                               prefHeight="45.0" style="-fx-background-radius: 10; -fx-border-color: #fab1a0; -fx-border-radius: 10; -fx-background-color: white;">
+                    <font><Font size="14.0"/></font>
+                </PasswordField>
+                <Label text="* Güvenliğiniz için şifrenizi kimseyle paylaşmayın." textFill="#999" style="-fx-font-size: 11px;"/>
+            </VBox>
+            
+            <HBox alignment="CENTER" style="-fx-background-color: #ffeaa7; -fx-background-radius: 10; -fx-padding: 10;">
+                <Label fx:id="lblRezervasyonSayisi" text="🎉 Toplam Rezervasyonunuz: 0" textFill="#d35400">
+                    <font><Font name="System Bold" size="15.0"/></font>
+                </Label>
+            </HBox>
+        </VBox>
+
+        <HBox spacing="20.0" alignment="CENTER">
+             <VBox.margin><Insets top="10.0"/></VBox.margin>
+             
+             <Button text="← Ana Menü" onAction="#handleGeri" 
+                     style="-fx-background-color: #636e72; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand; -fx-padding: 12 25;"/>
+             
+             <Button text="Değişiklikleri Kaydet ✓" onAction="#handleUpdateProfil" 
+                     style="-fx-background-color: #d63031; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand; -fx-padding: 12 30; -fx-effect: dropshadow(three-pass-box, rgba(214,48,49,0.4), 10, 0, 0, 5);"/>
+        </HBox>
+        
+    </VBox>
+</StackPane>

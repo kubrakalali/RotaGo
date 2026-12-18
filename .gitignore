@@ -1,0 +1,18 @@
+# Java / Maven
+target/
+bin/
+*.class
+# Runtime data and logs (may contain personal information)
+data.ser
+acenta_data.ser
+app_settings.properties
+*.log
+# IDE
+.metadata/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+.DS_Store
+.git_backup/
